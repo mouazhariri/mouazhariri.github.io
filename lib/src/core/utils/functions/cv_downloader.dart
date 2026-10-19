@@ -8,7 +8,7 @@ import 'cv_downloader_stub.dart'
 abstract class CvDownloader {
   const CvDownloader._();
 
-  static const String fileName = 'Mouaz-Hariri-CV.pdf';
+  static const String fileName = 'Mouaz_Hariri_Resume.pdf';
 
   static Future<String> download() => impl.downloadCv();
 }

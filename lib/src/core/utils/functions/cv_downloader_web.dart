@@ -6,7 +6,7 @@ import 'package:web/web.dart' as web;
 /// Web implementation — creates a Blob from the bundled PDF and triggers a
 /// browser download with the real file name (no server needed).
 Future<String> downloadCv() async {
-  const assetPath = 'assets/files/Mouaz-Hariri-CV.pdf';
+  const assetPath = 'assets/files/Mouaz_Hariri_Resume.pdf';
   final ByteData raw = await rootBundle.load(assetPath);
   final bytes = raw.buffer.asUint8List(raw.offsetInBytes, raw.lengthInBytes);
 
@@ -18,10 +18,10 @@ Future<String> downloadCv() async {
 
   final anchor = web.HTMLAnchorElement()
     ..href = url
-    ..download = 'Mouaz-Hariri-CV.pdf';
+    ..download = 'Mouaz_Hariri_Resume.pdf';
   web.document.body?.appendChild(anchor);
   anchor.click();
   anchor.remove();
   web.URL.revokeObjectURL(url);
-  return 'Mouaz-Hariri-CV.pdf';
+  return 'Mouaz_Hariri_Resume.pdf';
 }

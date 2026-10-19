@@ -28853,7 +28853,7 @@ aU4(){return A.aCV()},
 aCV(){var s=0,r=A.O(t.N),q,p,o,n,m,l,k,j
 var $async$aCV=A.P(function(a,b){if(a===1)return A.L(b,r)
 for(;;)switch(s){case 0:s=3
-return A.K($.n_().e_("assets/files/Mouaz-Hariri-CV.pdf"),$async$aCV)
+return A.K($.n_().e_("assets/files/Mouaz_Hariri_Resume.pdf"),$async$aCV)
 case 3:o=b
 n=J.jb(B.aD.gbY(o),o.byteOffset,o.byteLength)
 m=v.G
@@ -28861,13 +28861,13 @@ l=new m.Blob(A.b([n],t.jl),{type:"application/pdf"})
 k=m.URL.createObjectURL(l)
 j=m.document.createElement("a")
 j.href=k
-j.download="Mouaz-Hariri-CV.pdf"
+j.download="Mouaz_Hariri_Resume.pdf"
 p=m.document.body
 if(p!=null)p.appendChild(j)
 j.click()
 j.remove()
 m.URL.revokeObjectURL(k)
-q="Mouaz-Hariri-CV.pdf"
+q="Mouaz_Hariri_Resume.pdf"
 s=1
 break
 case 1:return A.M(q,r)}})
