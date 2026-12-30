@@ -91,7 +91,7 @@ void main() {
 
     // Sanity check that the redesigned sections actually rendered on a phone.
     expect(find.text('Send me a message'), findsOneWidget);
-    expect(find.text('Skills & Technologies'), findsOneWidget);
+    expect(find.text('My professional journey'), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump(const Duration(seconds: 1));

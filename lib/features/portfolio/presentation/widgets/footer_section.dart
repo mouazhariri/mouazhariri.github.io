@@ -24,10 +24,9 @@ class FooterSection extends StatelessWidget {
     ('nav.home', 0),
     ('nav.about', 1),
     ('nav.services', 2),
-    ('nav.skills', 3),
-    ('nav.experience', 4),
-    ('nav.projects', 5),
-    ('nav.contact', 6),
+    ('nav.experience', 3),
+    ('nav.projects', 4),
+    ('nav.contact', 5),
   ];
 
   SocialLinkEntity? _byType(SocialLinkType type) =>

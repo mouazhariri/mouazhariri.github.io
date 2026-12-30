@@ -16,10 +16,9 @@ import '../widgets/hero_section.dart';
 import '../widgets/nav_bar.dart';
 import '../widgets/projects_section.dart';
 import '../widgets/services_section.dart';
-import '../widgets/skills_section.dart';
 
 /// Section indices — order matters (used for nav + scroll-spy).
-enum PortfolioSection { home, about, services, skills, experience, projects, contact }
+enum PortfolioSection { home, about, services, experience, projects, contact }
 
 /// Full single-page portfolio shell.
 class PortfolioScreen extends ConsumerStatefulWidget {
@@ -148,10 +147,6 @@ class _PortfolioScreenState extends ConsumerState<PortfolioScreen> {
             key: _sectionKeys[PortfolioSection.services.index],
             services: content.services,
             onHire: () => _scrollToSection(PortfolioSection.contact.index),
-          ),
-          SkillsSection(
-            key: _sectionKeys[PortfolioSection.skills.index],
-            skills: content.skills,
           ),
           ExperienceSection(
             key: _sectionKeys[PortfolioSection.experience.index],
